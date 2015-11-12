@@ -9,3 +9,6 @@ success:Function(response){}
 
 $('Name').highcharts({JSONGoesHERE}
 $('Name').highcharts().reflow
+
+
+#id.GPH.graph
