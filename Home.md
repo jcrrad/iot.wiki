@@ -12,3 +12,5 @@ $('Name').highcharts().reflow
 
 
 #id.GPH.graph
+
+app.use('/static', express.static('public')); 
